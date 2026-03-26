@@ -1,0 +1,111 @@
+{
+    "mcpServers": {
+        "openai": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@anthropic-sdk/mcp-server-openai",
+                "--api-key",
+                "${OPENAI_API_KEY}"
+            ],
+            "env": {
+                "OPENAI_API_KEY": "sk-..."
+            }
+        },
+        "gemini": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@google-ai/mcp-server-gemini",
+                "--api-key",
+                "${GEMINI_API_KEY}"
+            ],
+            "env": {
+                "GEMINI_API_KEY": "..."
+            }
+        },
+        "github": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-github",
+                "--personal-access-token",
+                "${GITHUB_TOKEN}"
+            ],
+            "env": {
+                "GITHUB_TOKEN": "ghp_..."
+            }
+        },
+        "context7": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@upstash/context7-mcp",
+                "--api-key",
+                "${CONTEXT7_API_KEY}"
+            ],
+            "env": {
+                "CONTEXT7_API_KEY": "..."
+            }
+        },
+        "shadcn": {
+            "command": "npx",
+            "args": [
+                "shadcn@latest",
+                "mcp"
+            ]
+        },
+        "code-analysis": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-eslint"
+            ]
+        },
+        "database": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-postgres",
+                "--connection-string",
+                "${DATABASE_URL}"
+            ],
+            "env": {
+                "DATABASE_URL": "postgresql://..."
+            }
+        },
+        "aws": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-aws",
+                "--region",
+                "us-east-1"
+            ],
+            "env": {
+                "AWS_ACCESS_KEY_ID": "AKIA...",
+                "AWS_SECRET_ACCESS_KEY": "..."
+            }
+        },
+        "documentation": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-markdown"
+            ]
+        }
+    },
+    "settings": {
+        "defaultModel": "openai-gpt4",
+        "fallbackModel": "gemini-pro",
+        "timeout": 30000,
+        "retryAttempts": 3
+    }
+}
+
+// Setup guide:
+// 1. Install: npm install -g @modelcontextprotocol/cli
+// 2. Set environment variables in ~/.gemini/antigravity/mcp_config.json or system env
+// 3. Validate: mcp validate --config ./mcp_config.json
+// 4. Test connections: mcp test --config ./mcp_config.json
+

@@ -1,0 +1,116 @@
+transactionType,principalId,productCategory,basicriderTpaSstFeeOthers,productCode,productName,productDetails,productBSC,commY1,commY2,commY3,CommY4,commY5,commY6
+Family Takaful,GETB,Ordinary Family Takaful,Basic,738,738,738,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Basic,739,739,739,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,GETB,Ordinary Family Takaful,Basic,752,752,752,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Basic,758,758,758,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,AIA,Ordinary Family Takaful,Basic,PDT-76,AIA - A-Life Ikhtiar,PDT-76 : AIA - A-Life Ikhtiar,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,AIA,Ordinary Family Takaful,Basic,PDT-105,AIA - A-Life Mediflex-i,PDT-105 : AIA - A-Life Mediflex-i,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,Rider,PDT-78,AIA - A-Plus Ikhtiar Enhancer,PDT-78 : AIA - A-Plus Ikhtiar Enhancer,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,AIA,Ordinary Family Takaful,Rider,PDT-81,AIA - A-Plus LegasiEnhancer,PDT-81 : AIA - A-Plus LegasiEnhancer,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,AIA,Ordinary Family Takaful,Rider,PDT-107,AIA - A-Plus MediBoost-i,PDT-107 : AIA - A-Plus MediBoost-i,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,Rider,PDT-106,AIA - A-Plus MediRecover-i,PDT-106 : AIA - A-Plus MediRecover-i,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,Rider,PDT-77,AIA - A-Plus Total Health,PDT-77 : AIA - A-Plus Total Health,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,Basic,PDT-65,AIA - Kasih Famili,PDT-65 : AIA - Kasih Famili,No,0.54,0.33,0.22,0.16,0.8,0.8
+Family Takaful,AIA,Ordinary Family Takaful,Basic,PDT-66,AIA - Legasi Beyond,PDT-66 : AIA - Legasi Beyond,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Family Takaful,AIA,Ordinary Family Takaful,Basic,PDT-75,AIA - Medik Famili,PDT-75 : AIA - Medik Famili,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,ART0,ART0,ART0,ART0,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,EFTB,Ordinary Family Takaful,Rider,PDT-8,EFTB - Accidental Death Benefit,PDT-8 : EFTB - Accidental Death Benefit,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,EFTB,Ordinary Family Takaful,Rider,PDT-7,EFTB - Critical Illness,PDT-7 : EFTB - Critical Illness,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,EFTB,Investment Linked Family Takaful,Basic,PDT-6,EFTB - Elite Takafulink,PDT-6 : EFTB - Elite Takafulink,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Family Takaful,EFTB,Investment Linked Family Takaful,Basic,PDT-341,EFTB - ElitePlus Takafulink,PDT-341 : EFTB - ElitePlus Takafulink,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Family Takaful,EFTB,Investment Linked Family Takaful,Rider,EFTB_Enricher,EFTB - Enricher,EFTB_Enricher : EFTB - Enricher,No,0,0,0,0,0,0
+Group Takaful,EFTB,Group Family Takaful,Basic,PDT-79,EFTB - Group Hospitalization & Surgical,PDT-79 : EFTB - Group Hospitalization & Surgical,No,0.1,0,0,0,0,0
+Group Takaful,EFTB,Group Family Takaful,Basic,PDT-364,EFTB - Group Outpatient Takaful,PDT-364 : EFTB - Group Outpatient,No,0.1,0,0,0,0,0
+Group Takaful,EFTB,Group Family Takaful,Basic,PDT-96,EFTB - Group Term Takaful,PDT-96 : EFTB - Group Term Takaful,No,0.1,0,0,0,0,0
+Family Takaful,EFTB,Ordinary Family Takaful,Basic,PDT-4,EFTB - Harmoni,PDT-4 : EFTB - Harmoni,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,EFTB,Ordinary Family Takaful,Basic,PDT-141,EFTB - Madani,PDT-141 : EFTB - Madani,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,EFTB,Ordinary Family Takaful,Rider,PDT-321,EFTB - Takaful Medical Plus,PDT-321 : EFTB - Takaful Medical Plus,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,EFTB,Ordinary Family Takaful,Rider,PDT-44,EFTB - Top Up,PDT-44 : EFTB - Top Up,No,0.03,0.03,0.03,0.03,0.03,0.03
+General Takaful,EGTB,Motor Takaful,Basic,PDT-272,EGTB - Commercial Vehicles,PDT-272 : EGTB - Commercial Vehicles,No,0.1,0,0,0,0,0
+General Takaful,EGTB,Other General Takaful,Basic,PDT-113,EGTB - Comprehensive Perils (All Risks),PDT-113 : EGTB - Comprehensive Perils (All Risks),No,0.25,0,0,0,0,0
+General Takaful,EGTB,Contractors' All Risks & Engineering Takaful,Basic,PDT-45,EGTB - Contractor's All Risk,PDT-45 : EGTB - Contractor's All Risk,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Liabilities Takaful,Basic,PDT-116,EGTB - Electronic Equipment,PDT-116 : EGTB - Electronic Equipment,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Fire Takaful,Basic,PDT-120,EGTB - Fire - Dwelling,PDT-120 : EGTB - Fire - Dwelling,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Fire Takaful,Basic,PDT-71,EGTB - Fire - SME Biz Care,PDT-71 : EGTB - Fire - SME Biz Care,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Fire Takaful,Basic,PDT-47,EGTB - Houseowner/Householder,PDT-47 : EGTB - Houseowner/Householder,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Marine Hull Takaful,Basic,PDT-123,EGTB - Marine Cargo,PDT-123 : EGTB - Marine Cargo,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Liabilities Takaful,Basic,PDT-46,EGTB - Medical Malpractice Liability,PDT-46 : EGTB - Medical Malpractice Liability,No,0.15,0,0,0,0,0
+General Takaful,EGTB,Other General Takaful,Basic,PDT-124,EGTB - Money,PDT-124 : EGTB - Money,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Personal Accident General Takaful,Basic,PDT-33,EGTB - Motor - Personal Accident,PDT-33 : EGTB - Motor - Personal Accident,No,0.1,0,0,0,0,0
+General Takaful,EGTB,Motor Takaful,Basic,PDT-274,EGTB - Motorcycle,PDT-274 : EGTB - Motorcycle,No,0.1,0,0,0,0,0
+General Takaful,EGTB,Personal Accident General Takaful,Basic,PDT-275,EGTB - Personal Accident,PDT-275 : EGTB - Personal Accident,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Principal SST and Stamp Duty,SST,EGTBOtherAmount,EGTB - Principal SST and Stamp Duty,EGTBOtherAmount : EGTB - Principal SST and Stamp Duty,No,0,0,0,0,0,0
+General Takaful,EGTB,Motor Takaful,Basic,PDT-31,EGTB - Private Car,PDT-31 : EGTB - Private Car,No,0.1,0,0,0,0,0
+General Takaful,EGTB,Liabilities Takaful,Basic,PDT-69,EGTB - Professional Indemnity,PDT-69 : EGTB - Professional Indemnity,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Liabilities Takaful,Basic,PDT-99,EGTB - Public Liability,PDT-99 : EGTB - Public Liability,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Personal Accident General Takaful,Basic,PDT-32,EGTB - Travel,PDT-32 : EGTB - Travel,No,0.25,0,0,0,0,0
+General Takaful,EGTB,Workmen's Compensation & Employers' Liabilities General Takaful,Basic,PDT-59,EGTB - Workmen's Compensation,PDT-59 : EGTB - Workmen's Compensation,No,0.25,0,0,0,0,0
+Family Takaful,GETB,Ordinary Family Takaful,Basic,FAJ758,FAJ758,FAJ758,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-39,GETB - Accidental Death Benefit - Generasi,PDT-39 : GETB - Accidental Death Benefit - Generasi,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Basic,PDT-24,GETB - Evo,PDT-24 : GETB - Evo,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Basic,PDT-23,GETB - Generasi,PDT-23 : GETB - Generasi,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Group Takaful,GETB,Group Family Takaful,Basic,PDT-365,GETB - Group Hospitalization & Surgical,PDT-365 : GETB - Group Hospitalization & Surgical,No,0.1,0,0,0,0,0
+Group Takaful,GETB,Group Family Takaful,Basic,PDT-366,GETB - Group Term Takaful,PDT-366 : GETB - Group Term Takaful,No,0.1,0,0,0,0,0
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-226,GETB - i-Medi Shield Rider,PDT-226 : GETB - i-Medi Shield Rider,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-234,GETB - i-Provider Critical Illness Term Rider,PDT-234 : GETB - i-Provider Critical Illness Term Rider,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-224,GETB - i-Saver PIA Rider,PDT-224 : GETB - i-Saver PIA Rider,No,0,0,0,0,0,0
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-35,GETB - Lifetime Critical Illness - Evo,PDT-35 : GETB - Lifetime Critical Illness - Evo,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-34,GETB - Lifetime Critical Illness - Generasi,PDT-34 : GETB - Lifetime Critical Illness - Generasi,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-36,GETB - Medi ExPlus,PDT-36 : GETB - Medi ExPlus,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-30,GETB - Medi Rider,PDT-30 : GETB - Medi Rider,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-29,GETB - Medi Step Up,PDT-29 : GETB - Medi Step Up,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,GETB,Ordinary Family Takaful,Basic,PDT-27,GETB - Mediharapan,PDT-27 : GETB - Mediharapan,No,0.15,0.15,0.15,0.15,0.15,0.15
+Family Takaful,GETB,Ordinary Family Takaful,Basic,PDT-90,GETB - Nova,PDT-90 : GETB - Nova,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-41,GETB - Provider Plus,PDT-41 : GETB - Provider Plus,No,0.55,0.35,0.21,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Rider,PDT-91,GETB - Saver Contribution,PDT-91 : GETB - Saver Contribution,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,HLMT,Ordinary Family Takaful,Basic,PDT-19,HLMT - i-Flexi Protector,PDT-19 : HLMT - i-Flexi Protect,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,HLMT,Ordinary Family Takaful,Basic,PDT-108,HLMT - i-Hasanah Care,PDT-108 : HLMT - i-Care Hasanah,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,HLMT,Ordinary Family Takaful,Basic,PDT-20,HLMT - i-Heritage,PDT-20 : HLMT - I-Heritage,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,HLMT,Ordinary Family Takaful,Rider,PDT-26,HLMT - Regular Top Up,PDT-26 : HLMT - Regular Top Up,No,0.01,0.01,0.01,0.01,0.01,0.01
+Family Takaful,GETB,Ordinary Family Takaful,Basic,J108,J108,J108,Yes,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,GETB,Ordinary Family Takaful,Basic,J95,J95,J95,No,0.6,0.4,0.25,0.2,0.1,0.1
+Family Takaful,AIA,Ordinary Family Takaful,Basic,M2X2,M2X2,M2X2,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,PruBSN,Ordinary Family Takaful,Rider,PDT-Contribution Provider,PDT-Contribution Provider,PDT-Contribution Provider,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,PruBSN,Ordinary Family Takaful,Basic,PDT-11,PruBSN - Anugerah Basic,PDT-11 : PruBSN - Anugerah Basic,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,PruBSN,Investment Linked Family Takaful,Basic,PDT-12,PruBSN - Asaslink,PDT-12 : PruBSN - Asaslink,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Family Takaful,PruBSN,Ordinary Family Takaful,Rider,PDT-17,PruBSN - Saver Impian,PDT-17 : PruBSN - Saver Impian,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,PruBSN,Ordinary Family Takaful,Rider,PDT-303,PruBSN - TotalCare,PDT-303 : PruBSN - TotalCare,No,0.65,0.65,0.4,0.26,0.2,0.1
+Family Takaful,PruBSN,Ordinary Family Takaful,Rider,PDT-Wakalah,PruBSN - Wakalah,PDT-11 : PruBSN - Wakalah,No,0,0,0,0,0,0
+Family Takaful,PruBSN,Ordinary Family Takaful,Basic,PDT-13,PruBSN - Warisan Plus,PDT-13 : PruBSN - Warisan Plus,Yes,0.4,0.4,0.25,0.25,0.15,0.15
+Family Takaful,AIA,Ordinary Family Takaful,Basic,R2C2,R2C2,R2C2,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Others, ASWA,Road Tax,Road Tax,PDT-RoadTax,Road Tax,PDT-RoadTax : MYEG - Road Tax,No,0,0,0,0,0,0
+Others,ASWA,Service Fee,Fee,PDT-ServiceFee,Service Fee,PDT-ServiceFee : ASWA - Service Fee,No,1,0,0,0,0,0
+General Takaful,STMAB,Other General Takaful,Basic,PDT-153,STMAB - Comprehensive Perils (All Risks),PDT-153 : STMAB - Comprehensive Perils (All Risks),No,0.25,0,0,0,0,0
+General Takaful,STMAB,Contractors' All Risks & Engineering Takaful,Basic,PDT-52,STMAB - Contractor's All Risk,PDT-52 : STMAB - Contractor's All Risk,No,0.15,0,0,0,0,0
+General Takaful,STMAB,Fire Takaful,Basic,PDT-109,STMAB - Fire MySME,PDT-109 : STMAB - Fire MySME,No,0.15,0,0,0,0,0
+General Takaful,STMAB,Medical & Health General Takaful,Basic,PDT-62,STMAB - Foreign Worker Hospitalisation and Surgical Scheme (SKHPPA),PDT-62 : STMAB - Foreign Worker Hospitalisation and Surgical Scheme (SKHPPA),No,0.1,0,0,0,0,0
+General Takaful,STMAB,Medical & Health General Takaful,Basic,PDT-61,STMAB - Foreign Workers Takaful Guarantee,PDT-61 : STMAB - Foreign Workers Takaful Guarantee,No,0.1,0,0,0,0,0
+General Takaful,STMAB,Fire Takaful,Basic,PDT-51,STMAB - Householder/Houseowner,PDT-51 : STMAB - Householder/Houseowner,No,0.15,0,0,0,0,0
+General Takaful,STMAB,Liabilities Takaful,Basic,PDT-60,STMAB - Medical Malpractice Liability,PDT-60 : STMAB - Medical Malpractice Liability,No,0.15,0,0,0,0,0
+General Takaful,STMAB,Other General Takaful,Basic,PDT-163,STMAB - Money,PDT-163 : STMAB - Money,No,0.25,0,0,0,0,0
+General Takaful,STMAB,Motor Takaful,Basic,PDT-286,STMAB - Motorcycle,PDT-286 : STMAB - Motorcycle,No,0.1,0,0,0,0,0
+General Takaful,STMAB,Principal SST and Stamp Duty,SST,STMABOtherAmount,STMAB - Principal SST and Stamp Duty,STMABOtherAmount : STMAB - Principal SST and Stamp Duty,No,0,0,0,0,0,0
+General Takaful,STMAB,Motor Takaful,Basic,PDT-49,STMAB - Private Car,PDT-49 : STMAB - Private Car,No,0.1,0,0,0,0,0
+General Takaful,STMAB,Liabilities Takaful,Basic,PDT-370,STMAB - Professional Indemnity,PDT-370 : STMAB - Professional Indemnity,No,0.25,0,0,0,0,0
+General Takaful,STMAB,Liabilities Takaful,Basic,PDT-167,STMAB - Public Liability,PDT-167 : STMAB - Public Liability,No,0.25,0,0,0,0,0
+General Takaful,STMAB,Personal Accident General Takaful,Basic,PDT-169,STMAB - Travel,PDT-169 : STMAB - Travel,No,0.25,0,0,0,0,0
+General Takaful,STMAB,Workmen's Compensation & Employers' Liabilities General Takaful,Basic,PDT-73,STMAB - Workmen Compensation,PDT-73 : STMAB - Workmen Compensation,No,0.25,0,0,0,0,0
+General Takaful,TIGB,Motor Takaful,Basic,PDT-277,TIGB - Commercial Vehicles,PDT-277 : TIGB - Commercial Vehicles,No,0.1,0,0,0,0,0
+General Takaful,TIGB,Fire Takaful,Basic,PDT-145,TIGB - Fire - Industrial (Non-Residential),PDT-145 : TIGB - Fire - Industrial (Non-Residential),No,0.15,0,0,0,0,0
+General Takaful,TIGB,Group General Takaful,Basic,PDT-100,TIGB - Group Personal Accident,PDT-100 : TIGB - Group Personal Accident,No,0.25,0,0,0,0,0
+General Takaful,TIGB,Fire Takaful,Basic,PDT-67,TIGB - Householder/Houseowner,PDT-67 : TIGB - Householder/Houseowner,No,0.15,0,0,0,0,0
+General Takaful,TIGB,Motor Takaful,Basic,PDT-110,TIGB - Motorcycle,PDT-110 : TIGB - Motorcycle,No,0.1,0,0,0,0,0
+General Takaful,TIGB,Principal SST and Stamp Duty,SST,TIGBOtherAmount,TIGB - Principal SST and Stamp Duty,TIGBOtherAmount : TIGB - Principal SST and Stamp Duty,No,0,0,0,0,0,0
+General Takaful,TIGB,Motor Takaful,Basic,PDT-55,TIGB - Private Car,PDT-55 : TIGB - Private Car,No,0.1,0,0,0,0,0
+General Takaful,TIGB,Liabilities Takaful,Basic,PDT-93,TIGB - Public Liability,PDT-93 : TIGB - Public Liability,No,0.25,0,0,0,0,0
+Family Takaful,AIA,Ordinary Family Takaful,Basic,TPMP,TPMP,TPMP,No,0.03,0.03,0.03,0.03,0.03,0.03
+Family Takaful,ZFTB,Ordinary Family Takaful,Basic,PDT-10,ZFTB - Al Sham,PDT-10 : ZFTB - Al Sham,Yes,0.4,0.3,0.2,0.15,0.1,0.1
+Group Takaful,ZFTB,Group Family Takaful,Basic,PDT-361,ZFTB - Group Term Takaful,PDT-361 : ZFTB - Group Term Takaful,No,0.1,0,0,0,0,0
+Family Takaful,ZFTB,Ordinary Family Takaful,Basic,PDT-86,ZFTB - Proessential,PDT-86 : ZFTB - Proessential,Yes,0.65,0.65,0.4,0.26,0.2,0.1
+General Takaful,ZGTB,Fire Takaful,Basic,PDT-64,ZGTB - Fire & Theft,PDT-64 : ZGTB - Fire & Theft,No,0.15,0,0,0,0,0
+General Takaful,ZGTB,Fire Takaful,Basic,PDT-98,ZGTB - Houseowner/Householder,PDT-98 : ZGTB - Houseowner/Householder,No,0.15,0,0,0,0,0
+General Takaful,ZGTB,Personal Accident General Takaful,Basic,PDT-70,ZGTB - Motor - Personal Accident,PDT-70 : ZGTB - Motor - Personal Accident,No,0.1,0,0,0,0,0
+General Takaful,ZGTB,Motor Takaful,Basic,PDT-278,ZGTB - Motorcycle,PDT-278 : ZGTB - Motorcycle,No,0.1,0,0,0,0,0
+General Takaful,ZGTB,Principal SST and Stamp Duty,SST,ZGTBOtherAmount,ZGTB - Principal SST and Stamp Duty,ZGTBOtherAmount : ZGTB - Principal SST and Stamp Duty,No,0,0,0,0,0,0
+General Takaful,ZGTB,Motor Takaful,Basic,PDT-53,ZGTB - Private Car,PDT-53 : ZGTB - Private Car,No,0.1,0,0,0,0,0
+General Takaful,ZGTB,Personal Accident General Takaful,Basic,PDT-54,ZGTB - Travel,PDT-54 : ZGTB - Travel,No,0.25,0,0,0,0,0

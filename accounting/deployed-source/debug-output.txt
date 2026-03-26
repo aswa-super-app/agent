@@ -1,0 +1,10 @@
+=== AUTH ===
+stdout: admin@aifin-shariah.com	
+workspace@aswaadvisory.com	*
+
+stderr: 
+
+=== IMAGE ===
+stdout: asia-southeast1-docker.pkg.dev/aswa-super-app/cloud-run-source-deploy/aswa-accounting@sha256:5794c693c92ec888181e9f7fc5af18438ee6614ffe13bb6f622c7ec3b912a62a
+
+stderr: 

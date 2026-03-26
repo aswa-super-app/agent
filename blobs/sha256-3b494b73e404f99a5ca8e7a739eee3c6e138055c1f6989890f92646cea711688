@@ -1,0 +1,1 @@
+{"model_format":"","model_family":"glm4","model_families":["glm4"],"model_type":"355B","file_type":"FP8","remote_host":"https://ollama.com:443","remote_model":"glm-4.6","capabilities":["completion","tools","thinking"],"context_length":202752,"embedding_length":2048,"base_name":"glm-4.6","architecture":"amd64","os":"linux","rootfs":{"type":"layers","diff_ids":[]}}

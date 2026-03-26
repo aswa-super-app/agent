@@ -1,0 +1,23 @@
+BranchID,PrincipalID,BranchName,BranchAddress,BranchEmail,BranchMobile,BranchContactCategory,Status
+EGTB PP,EGTB,Etiqa General Takaful Berhad: Penang,"52, Jalan Perda Barat, Bandar Perda, 14000 Bukit Mertajam, Pulau Pinang",mahmud.a@etiqa.com.my,60129156418,Corporate Organization,Active
+EGTB PUT,EGTB,Etiqa General Takaful Berhad: Putrajaya,"No. 15 & 15A, Jalan P8G1, Presint 8, 62000 Putrajaya",nursuraya.t@etiqa.com.my,60128055570,Corporate Organization,Active
+EGTB KK,EGTB,Etiqa General Takaful Berhad: Kota Kinabalu,"Lot 88 Block I No. 16, Etiqa Asia City, Lorong Singgah Mata 5, Pusat Bandar Kota Kinabalu, 88000 Kota Kinabalu, Sabah",azlin.a@etiqa.com.my,60168120492,Corporate Organization,Active
+STMAB MEL,STMAB,Syarikat Takaful Malaysia Am Berhad Melaka,"148, Kompleks Munshi Abdullah Jalan Munshi Abdullah, 75100 Melaka, Melaka",shamsul.anis@takaful-malaysia.com.my,60123213543,Corporate Organization,Active
+TIGB KL,TIGB,Takaful Ikhlas General Berhad: KL Main,"5th Floor,Takaful Ikhlas General Berhad Bangunan Malaysian Re, No.17, Lorong Dungun, Damansara Heights, 50490 Kuala Lumpur",abubakarsidiq@takaful-ikhlas.com.my,60128489654,Corporate Organization,Active
+TIGB SP,TIGB,Takaful Ikhlas General Berhad: Sungai Petani,"No 57, Jalan Lagenda 3, Lagenda Heights, 8000 Sungai Petani, Kedah",nil,nil,Corporate Organization,Active
+ZGTB KL,ZGTB,Zurich General Takaful Berhad: KL Main,"Level 23A, Mercu 3, No. 3, Jalan Bangsar, KL Eco City, 59200 Kuala Lumpur",nil,nil,Corporate Organization,Active
+AIA KL,AIA,AIA Public Takaful Berhad: KL Main,"Level 13 and Level 29, Menara AIA,99 Jalan Ampang, 50450 Kuala Lumpur",nil,nil,Corporate Organization,Active
+EFTB KL,EFTB,Etiqa Family Takaful Berhad: KL Main,"Level 5, Tower B, Dataran Maybank, No 1 Jalan Maarof, 59000 Kuala Lumpur",fazidah.a@etiqa.com.my,60198187401,Corporate Organization,Active
+GETB KL,GETB,Great Eastern Takaful Berhad: KL Main,"Level 3, Menara Great Eastern, No. 303, Jalan Ampang, 50450 Kuala Lumpur",nurulrezeqqiahs@greateasterntakaful.com,60125678061,Corporate Organization,Active
+HLMT KL,HLMT,Hong Leong MSIG Takaful Berhad: KL Main,"Level 5, Tower B, PJ City Development, No. 15A, Jalan 219, Seksyen 51A, 46100 Petaling Jaya, Selangor",nil,nil,Corporate Organization,Active
+PruBSN KL,PruBSN,Prudential BSN Takaful Berhad: KL Main,"Level 13, Menara Prudential, Persiaran TRX Barat, 55188 Kuala Lumpur",nil,nil,Corporate Organization,Active
+STMKB KL,STMKB,Syarikat Takaful Malaysia Keluarga Berhad: KL Main,"26, Annex Block, Dataran Kewangan Darul Takaful, No. 4, Jalan Sultan Sulaiman, 50000 Kuala Lumpur",nil,nil,Corporate Organization,Active
+TIFB KL,TIFB,Takaful Ikhlas Family Berhad: KL Main,"IKHLAS Point, Tower 11A, Avenue 5, Bangsar South, No. 8, Jalan Kerinchi, 59200 Kuala Lumpur",nil,nil,Corporate Organization,Active
+ZFTB KL,ZFTB,Zurich Family Takaful Berhad: KL Main,"Level 23A, Mercu 3, No. 3, Jalan Bangsar, KL Eco City, 59200 Kuala Lumpur",nil,nil,Corporate Organization,Active
+PPZ KL,PPZ,Pusat Pungutan Zakat: KL Main,"No. 50, Jalan 6/27a, Seksyen 5, 53300 Kuala Lumpur",nil,nil,Corporate Organization,Active
+LZS KL,LZS,Lembaga Zakat Selangor: Main,"No. 1, Persiaran Bandar Raya, 40000 Shah Alam, Selangor",nil,nil,Corporate Organization,Active
+AFTAAS KL,AFTAAS,AFTAAS: KL Main,"2, Jalan Rampai Niaga 2, Rampai Business Park, 53300 Kuala Lumpur WP Kuala Lumpur",nil,nil,Corporate Organization,Active
+KCA KL,KCA,KCA: KL Main,"SG-01-08, First Floor, Ayuman Suites, Jalan Sentosa 2, Taman Bukit Lela, 53100 Gombak, Selangor",nil,nil,Corporate Organization,Active
+AWARIS KL,AWARIS,AWARIS: KL Main,"M2-12-03, 8 TRIUM, Menara 2, Jalan Cempaka SD 12/5, Bandar Sri Damansara, 52200 Kuala Lumpur WP Kuala Lumpur",nil,nil,Corporate Organization,Active
+MYEG KL,MYEG,MYEG,nil,nil,nil,Corporate Organization,Active
+ASWA KL,ASWA,ASWA Advisory Sdn Bhd - Direct Business,"T2A-13A-11, 3 Towers, 300, Jalan Ampang, 50000, Kuala Lumpur",nil,nil,Corporate Organization,Active
